@@ -1,1 +1,1 @@
-Hay!
+Esta é uma forma de termos um repositório coletivo de referências
